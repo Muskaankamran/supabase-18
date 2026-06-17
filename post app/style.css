@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color: #2d4b69;
+    padding: 15px 30px;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.search-input {
+    width: 200px;
+}
+
+.btn-search {
+    background-color: #2a649b;
+    color: white;
+    margin-left: 10px;
+}
+
+.btn-search:hover {
+    background-color: #2a649b;
+    color: white;
+}
+
+/* Post Button */
+.myBtn {
+    background-color: #5485e0;
+    color: white;
+    width: 100px;
+}
+
+.myBtn:hover {
+    background-color: #5485e0;
+    color: white;
+}
+
+/* Images */
+.bgImg {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.bgImg:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.selectedImg {
+    border: 2px solid black;
+}
+
+/* Edit Button */
+.myedit {
+    background-color: #062663;
+    color: white;
+    width: 100px;
+}
+
+.myedit:hover {
+    background-color: #062663;
+    color: white;
+}
+
+/* Delete Button */
+.mydelete {
+    background-color: #b01d00;
+    color: white;
+    width: 100px;
+}
+
+.mydelete:hover {
+    background-color: #b01d00;
+    color: white;
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+}
+
+.card-body {
+    min-height: 150px;
+    color: white;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .custom-navbar {
+        padding: 10px 15px;
+    }
+
+    .search-input {
+        width: 130px;
+    }
+}
